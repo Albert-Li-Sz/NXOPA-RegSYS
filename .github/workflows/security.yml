@@ -71,4 +71,4 @@ jobs:
         with:
           languages: javascript-typescript
           build-mode: none
-      - uses: github/codeql-action/analyze@f051dc808ef3645eb0d08647ec751634ec2304ac
+      - uses: github/codeql-action/analyze@ae92842b0e1a71cb1096410484456aebdbfe6541
